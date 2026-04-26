@@ -1,6 +1,6 @@
-# Jane Ajas - Personal Portfolio
+# Wangui-Web Personal Portfolio
 
-Live Site: https://jane-ajas.github.io/about-me.html
+Live Site: https://Wangui-Web.github.io/about-me.html
 
 ## About
 Mobile-first portfolio website built with HTML5 and CSS3 on Acode. 
@@ -27,7 +27,7 @@ HTML5 · CSS3 · Acode · GitHub Pages
 - GitHub Pages deployment
 
 ## Contact
-GitHub: @Jane-Ajas  
+GitHub: @Wangui-Web  
 Whatsapp: 0712557596
 Email: janewanguikaranja38@gmail.com
-Live Portfolio: https://jane-ajas.github.io/profile-website
+Live Portfolio: https://Wangui-Web.github.io/profile-website
